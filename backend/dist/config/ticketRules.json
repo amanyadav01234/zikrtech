@@ -1,0 +1,88 @@
+{
+    "categories": {
+        "Billing": {
+            "keywords": [
+                "invoice",
+                "billing",
+                "payment",
+                "charged",
+                "charge",
+                "subscription",
+                "plan",
+                "refund",
+                "receipt",
+                "price",
+                "refund requested"
+            ]
+        },
+        "Technical": {
+            "keywords": [
+                "error",
+                "bug",
+                "issue",
+                "crash",
+                "not working",
+                "cannot",
+                "failed",
+                "problem",
+                "down",
+                "outage",
+                "slow",
+                "lag",
+                "login failed"
+            ]
+        },
+        "Account": {
+            "keywords": [
+                "account",
+                "profile",
+                "password",
+                "2fa",
+                "verify",
+                "verification",
+                "locked",
+                "sign in",
+                "login",
+                "access denied"
+            ]
+        },
+        "Feature Request": {
+            "keywords": [
+                "feature",
+                "request",
+                "wish",
+                "would like",
+                "could you",
+                "add",
+                "suggestion",
+                "roadmap"
+            ]
+        }
+    },
+    "urgencyKeywords": {
+        "urgent": ["urgent", "immediately", "asap", "right now"],
+        "outage": ["outage", "down", "service unavailable"],
+        "security": ["hacked", "breach", "compromised", "security", "account takeover"]
+    },
+    "prioritySignals": [
+        { "keyword": "urgent", "priority": "P0" },
+        { "keyword": "immediately", "priority": "P0" },
+        { "keyword": "asap", "priority": "P0" },
+        { "keyword": "outage", "priority": "P0" },
+        { "keyword": "down", "priority": "P0" },
+        { "keyword": "security", "priority": "P0" },
+        { "keyword": "hacked", "priority": "P0" },
+        { "keyword": "refund", "priority": "P1" },
+        { "keyword": "billing", "priority": "P1" },
+        { "keyword": "slow", "priority": "P2" },
+        { "keyword": "lag", "priority": "P2" }
+    ],
+    "defaultCategory": "Other",
+    "maxKeywords": 10,
+    "confidenceTuning": {
+        "base": 0.15,
+        "categoryWeight": 0.55,
+        "priorityWeight": 0.3,
+        "cap": 0.95
+    }
+}
